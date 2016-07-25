@@ -13,4 +13,5 @@
 
 ## Extensions
 
-- [ ] Filtering item
+- [ ] Filtering / ordering item with price
+- [ ] Filtering / ordering item with category-specific characteristics
