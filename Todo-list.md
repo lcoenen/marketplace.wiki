@@ -6,7 +6,7 @@
 - [ ] Categories panel
 - [ ] Item displaying
 - [ ] Item searchbar
-- [ ] Sell item
+- [ ] Selling item
 - [ ] Bask page
 - [ ] Checking out and pay
 - [ ] Feedback system
